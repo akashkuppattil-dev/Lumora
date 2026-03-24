@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumora Triad | Intelligent Digital Experiences</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container": "#f0edef",
+                        "primary-fixed": "#d8e2ff",
+                        "surface": "#fcf8fb",
+                        "tertiary": "#5a5c5e",
+                        "surface-container-high": "#eae7ea",
+                        "primary": "#0058bc",
+                        "on-surface": "#1b1b1d",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dcd9dc",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#e2dfe1",
+                        "background": "#fcf8fb",
+                        "on-secondary-container": "#636264",
+                        "primary-fixed-dim": "#adc6ff",
+                        "on-secondary-fixed": "#1b1b1d",
+                        "surface-container-low": "#f6f3f5",
+                        "primary-container": "#0070eb",
+                        "secondary-fixed-dim": "#c8c6c8",
+                        "on-primary-fixed-variant": "#004493",
+                        "on-tertiary-fixed-variant": "#454749",
+                        "outline-variant": "#c1c6d7",
+                        "outline": "#717786",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#474649",
+                        "on-primary-container": "#fefcff",
+                        "on-background": "#1b1b1d",
+                        "on-surface-variant": "#414755",
+                        "secondary-fixed": "#e4e2e4",
+                        "on-tertiary-container": "#fcfcfe",
+                        "surface-tint": "#005bc1",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#1a1c1d",
+                        "inverse-on-surface": "#f3f0f2",
+                        "surface-container-highest": "#e4e2e4",
+                        "inverse-primary": "#adc6ff",
+                        "surface-bright": "#fcf8fb",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e4e2e4",
+                        "on-primary-fixed": "#001a41",
+                        "inverse-surface": "#303032",
+                        "tertiary-container": "#737576",
+                        "secondary": "#5f5e60",
+                        "tertiary-fixed-dim": "#c6c6c8",
+                        "tertiary-fixed": "#e2e2e4",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #fcf8fb; color: #1b1b1d; -webkit-font-smoothing: antialiased; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .text-balance { text-wrap: balance; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(27,27,29,0.04)] dark:shadow-none transition-all duration-300">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-zinc-900 dark:text-zinc-50">Lumora Triad</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-blue-600 dark:text-blue-500 font-semibold font-sans tracking-tight text-sm transition-colors duration-300" href="#">Home</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-sans tracking-tight font-medium text-sm hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300" href="#">Services</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-sans tracking-tight font-medium text-sm hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300" href="#">Projects</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-sans tracking-tight font-medium text-sm hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300" href="#">About</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-sans tracking-tight font-medium text-sm hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-sans text-sm font-semibold scale-102 active:scale-98 transition-all duration-300 shadow-lg shadow-primary/20">
+                Get Started
+            </button>
+</div>
+</nav>
+<!-- SECTION 2: HERO -->
+<header class="relative h-[921px] w-full flex items-center justify-center overflow-hidden bg-zinc-950">
+<div class="absolute inset-0 opacity-40">
+<img class="w-full h-full object-cover" data-alt="cinematic dark abstract visualization of a neural network with glowing blue data nodes and interconnected light trails in deep space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf964TOdM-KcsiWwHWfcZ5Ul7NZlreoq0yvgsu9ltCHMwtqpXQQCIpaSeDgtan12NmoGmyXVuL74S6K4ndmEMMQ5CPKlOtQm0i_cP2HjMIqS3CTUYJklFN27sPLhfyX2fHYqsSRrGcX1Cx0uVu71BYbrZald0zQLOscZAtUp-Uy5DstSCeThyjyMj6zJTsFXbXDAexydSSkoZZKEKAmNHC3m3vF4Xec_BdkdUfeE8Hbep3PT2QvZjY5tAsYMLK9P2p8sOJMJFldTM"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-b from-zinc-950/20 via-zinc-950/60 to-zinc-950"></div>
+<div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+<h1 class="text-5xl md:text-8xl font-bold text-white tracking-tighter leading-[1.1] mb-8 text-balance">
+                We build intelligent digital experiences
+            </h1>
+<p class="text-xl md:text-2xl text-zinc-400 max-w-2xl mx-auto mb-12 font-light leading-relaxed">
+                Engineering design, technology, and growth into one powerful system.
+            </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="w-full md:w-auto px-10 py-5 bg-primary text-white rounded-full font-semibold text-lg hover:scale-105 transition-transform duration-300">
+                    View Projects
+                </button>
+<button class="w-full md:w-auto px-10 py-5 bg-white/10 backdrop-blur-md text-white border border-white/20 rounded-full font-semibold text-lg hover:bg-white/20 transition-all duration-300">
+                    Get Started
+                </button>
+</div>
+</div>
+</header>
+<!-- SECTION 3: SECOND HERO (LIGHT) -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid lg:grid-cols-2 gap-20 items-end mb-32">
+<div>
+<h2 class="text-6xl md:text-7xl font-bold tracking-tighter text-on-surface mb-8">Design. Build. Grow.</h2>
+<p class="text-2xl text-on-surface-variant font-light max-w-xl">A full-stack digital partner for modern businesses seeking precision and scale.</p>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-12">
+<div class="group">
+<div class="w-16 h-16 bg-surface-container-high rounded-2xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-500">
+<span class="material-symbols-outlined text-primary group-hover:text-white transition-colors duration-500" data-icon="code">code</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Build</h3>
+<p class="text-on-surface-variant leading-relaxed">High-performance development tailored for speed, security, and uncompromising stability.</p>
+</div>
+<div class="group">
+<div class="w-16 h-16 bg-surface-container-high rounded-2xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-500">
+<span class="material-symbols-outlined text-primary group-hover:text-white transition-colors duration-500" data-icon="palette">palette</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Design</h3>
+<p class="text-on-surface-variant leading-relaxed">Human-centric UI/UX that transforms complex utility into intuitive, beautiful interactions.</p>
+</div>
+<div class="group">
+<div class="w-16 h-16 bg-surface-container-high rounded-2xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-500">
+<span class="material-symbols-outlined text-primary group-hover:text-white transition-colors duration-500" data-icon="trending_up">trending_up</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Grow</h3>
+<p class="text-on-surface-variant leading-relaxed">Strategic SEO and performance marketing designed to capture and convert modern audiences.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: PROJECTS GRID -->
+<section class="py-32 bg-surface-container-low rounded-t-[4rem]">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex justify-between items-end mb-20">
+<h2 class="text-5xl font-bold tracking-tighter">Selected Works</h2>
+<a class="text-primary font-semibold flex items-center gap-2 group" href="#">
+                    All Case Studies 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<div class="group relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-lowest shadow-[0_20px_40px_rgba(27,27,29,0.04)]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="clean overhead shot of high-end mechanical keyboard and minimalist desktop setup with neutral gray tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJJDbckaIPPMKM6iUVv6_5M7Bdws1hCw8u0k8pK1iNdxsFZibSqWpOwN1rTh-lvEZBekBygT9Tvjfzh5UllrlFrZEUyk8vmBnlFQJ2KzFbM0z8WNP20dY3VCx_19BARaSj6KnjO8k5_tAcq7G8RwhZq0_rwSNRQdMSE1Q20xv2VL9mV_PW4csCpXoptmSJRP8cg8Oh5GLNCXnd14iuRdKZRBETkfa45UMQFvhOlRkHHSFeUtKRFvmP8GuaSN0zALciP8R1U9sAqos"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10 w-full">
+<p class="text-primary-fixed-dim text-xs font-bold tracking-widest uppercase mb-2">Fintech</p>
+<h3 class="text-white text-3xl font-bold mb-4">Aura Pay</h3>
+<p class="text-zinc-300 mb-6 text-sm">Simplifying global transactions with AI-driven security protocols.</p>
+<button class="px-6 py-2 bg-white/10 backdrop-blur-md border border-white/20 text-white rounded-full text-sm font-semibold hover:bg-white/20 transition-all">View Case Study</button>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-lowest shadow-[0_20px_40px_rgba(27,27,29,0.04)]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="modern minimalist laptop screen showing clean data dashboard with blue and grey UI elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7fjXoJGee5RDHr3Jigmjrp8uemW9MCJSQONnluZIr4w6RAkCsXNR1f5kkDvKOi_prosFQMeq3HlLSUOxFEFBXMSxEYDOLKJJnJBv1-7NXcwCo8ngOaae3Ytj_n5IQ6jWpVq44aBvmVl6nsdyuMy6nfD4LOxAKcSAHcy-2zHPGMSVtAJhgK0UVBsCr8DUnxoXu36WnJyPFbQ5_i9kVG6zyIEs98afDR0vayLSkFfr9wfOHg0lLRZ9gEwkXS0i3rIqwnojMUwrbjBY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10 w-full">
+<p class="text-primary-fixed-dim text-xs font-bold tracking-widest uppercase mb-2">SaaS</p>
+<h3 class="text-white text-3xl font-bold mb-4">Nexus Flow</h3>
+<p class="text-zinc-300 mb-6 text-sm">An enterprise workflow solution for distributed creative teams.</p>
+<button class="px-6 py-2 bg-white/10 backdrop-blur-md border border-white/20 text-white rounded-full text-sm font-semibold hover:bg-white/20 transition-all">View Case Study</button>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="group relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-lowest shadow-[0_20px_40px_rgba(27,27,29,0.04)]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="macro close-up of premium watch gears and precision mechanical parts in cool steel lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4m4WpEMo93SR0LjKH8bJIn5JxKCc38jMLbvmg4cOx34tyXdBXyUTpIAOI-KHEr0q7ZcwFIQiv2oHjISsLt6JcYATy8uR5xYHSbd0p8vphO4knkmCKbE2Z7dwmO-p4aCLtl4K3cnqSUfm0PbkdAziw2mBuXs14rBYIGhl-r9fbGbdZPn4Xg4ZA9xdddKLD4o97WuUJ1L0yH7fAwUIxGSA3aHpVU4mOXdWShpz7W0JiXhebMKCynra8szZY8uc-gUToup0eks08ClU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10 w-full">
+<p class="text-primary-fixed-dim text-xs font-bold tracking-widest uppercase mb-2">E-Commerce</p>
+<h3 class="text-white text-3xl font-bold mb-4">Veloce Lux</h3>
+<p class="text-zinc-300 mb-6 text-sm">Redefining the luxury timepiece shopping experience online.</p>
+<button class="px-6 py-2 bg-white/10 backdrop-blur-md border border-white/20 text-white rounded-full text-sm font-semibold hover:bg-white/20 transition-all">View Case Study</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: SERVICES ECOSYSTEM -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="text-5xl font-bold tracking-tighter mb-20 text-center">Core Capabilities</h2>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="group relative h-96 overflow-hidden rounded-xl bg-zinc-900">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="cinematic close-up of coding on a screen in a dark room with soft blue neon reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQrzGmmidzLLeqC0eWYC_eYwJrsOk_0t-JNTrwjW0-8wkxLAFVCjyXjJM7Tkf-ytnrytB7Za91R6LQcZSq2PhL_X6uiwGbZkGGM7IL6kUPYkLKg3TZoUNPhUgBDKyMfDrYJ_7VAS5PM_e2oIQ0H0HiKwq5rzliZvegSG3mJEYrY4moh_6IdxKjPeypoybXESDjBiW_5XvbQ3GAisZq2j2fmyUoGqS5tLm9qA5-x3P2T9zV-ZTqeenx-d51hbwEHXSlUDEwwlkqUBE"/>
+<div class="absolute inset-0 p-12 flex flex-col justify-end">
+<h3 class="text-3xl font-bold text-white mb-2">Web Development</h3>
+<p class="text-zinc-300 max-w-sm">Scalable architecture meeting modern performance standards.</p>
+</div>
+</div>
+<div class="group relative h-96 overflow-hidden rounded-xl bg-zinc-900">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="abstract artistic composition of soft flowing colorful ribbons in blue and white on a light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxGT5GjFuPSoso8_k-n2FndorDs5TJw_TiqN6N8ZRPTWW3ivmNhq6XvyKJhLhnJJVg96GsMPFTe_4iI4b8XK6aN6WtXDLNr8P2a_kh-PcHGIgWP5CHFjl0bekoJmRV-h0baqnNYUV_IUCISedsVbRi1srDW6ZZ7SfxNqv4jn16ObH0fhZDBmWgCffv5F22VouoAbPrmjCFdpmadQpZXi4y1jtoO3ZwFXtnEUm-7qp2uwWnpKB5ssXEp7j5qJI7XsGpOTzBwmS2njE"/>
+<div class="absolute inset-0 p-12 flex flex-col justify-end">
+<h3 class="text-3xl font-bold text-white mb-2">UI/UX Design</h3>
+<p class="text-zinc-300 max-w-sm">Designing digital products people love to use every day.</p>
+</div>
+</div>
+<div class="group relative h-96 overflow-hidden rounded-xl bg-zinc-900">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="overhead view of a team collaborating with post-it notes and clean design sketches on a white table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwJ_J_BVLjhlza1jrpT42AE1OBCfx4zFQd7paJu1D05iOqEvj6BmhhMdoS6mVbSwpeptYn8qaiTV_0eJFknpDLLArQ7qzd0fZMDOWoCaeUZK6bckSfFIFbuUqV7ZQ4xLctu6f_kl28cgvwh2Jdn51WzTQ59eYBAkAA9G-PoxGW2Q8UBSMKag5BjKCqZOm2DhYMocQxnEGzvdwdO71o0Edrz282mpN11NK7MmeJa15p7GTemVtN4TYUWrw5lT6DboyMMek07DtMaSE"/>
+<div class="absolute inset-0 p-12 flex flex-col justify-end">
+<h3 class="text-3xl font-bold text-white mb-2">Branding</h3>
+<p class="text-zinc-300 max-w-sm">Crafting visual identities that resonate with authority.</p>
+</div>
+</div>
+<div class="group relative h-96 overflow-hidden rounded-xl bg-zinc-900">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="minimalist graph showing steady growth trend with clean blue lines on a high-contrast background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_6tbWfy6-vjVoEfVcwXjrzHp8ADF9A4bf-tkUNeK69cog714XzFjGYB3jz_xsObfmEja_M9KOc3IjWAgUU25UCO9-OPhhig9PU6xjkAl-NgAObJ1XUO5hgHCtIt5e8X1d2abxw9zMuOPoVMU1vMtVaQ94wX3Teukgiq6mdMD1z49Jhbj14YRpsttwLnIq8fJociFmp8Jh-tvzMfmJp-NvGZazN5sqGm-k1WWIcLgXts7Ow0EEQ0U8BjhLLmwBDVETa6zMswnO_4g"/>
+<div class="absolute inset-0 p-12 flex flex-col justify-end">
+<h3 class="text-3xl font-bold text-white mb-2">SEO &amp; Growth</h3>
+<p class="text-zinc-300 max-w-sm">Strategic visibility designed for the next era of search.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: PROCESS -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="max-w-2xl mb-24">
+<h2 class="text-5xl font-bold tracking-tighter mb-6">Our Process</h2>
+<p class="text-on-surface-variant text-xl">A surgical approach to every project, ensuring precision at every milestone.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative">
+<div class="hidden md:block absolute top-12 left-0 w-full h-px bg-outline-variant/30 z-0"></div>
+<div class="relative z-10 group">
+<div class="w-24 h-24 rounded-full bg-surface-container-lowest flex items-center justify-center mb-8 shadow-sm group-hover:scale-110 transition-transform duration-500">
+<span class="text-2xl font-bold text-primary">01</span>
+</div>
+<h4 class="text-xl font-bold mb-3">Discover</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Defining vision through deep research and stakeholder alignment.</p>
+</div>
+<div class="relative z-10 group">
+<div class="w-24 h-24 rounded-full bg-surface-container-lowest flex items-center justify-center mb-8 shadow-sm group-hover:scale-110 transition-transform duration-500">
+<span class="text-2xl font-bold text-primary">02</span>
+</div>
+<h4 class="text-xl font-bold mb-3">Design</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Iterative prototyping and high-fidelity visual engineering.</p>
+</div>
+<div class="relative z-10 group">
+<div class="w-24 h-24 rounded-full bg-surface-container-lowest flex items-center justify-center mb-8 shadow-sm group-hover:scale-110 transition-transform duration-500">
+<span class="text-2xl font-bold text-primary">03</span>
+</div>
+<h4 class="text-xl font-bold mb-3">Develop</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Clean, efficient code utilizing modern tech stacks and AI tools.</p>
+</div>
+<div class="relative z-10 group">
+<div class="w-24 h-24 rounded-full bg-surface-container-lowest flex items-center justify-center mb-8 shadow-sm group-hover:scale-110 transition-transform duration-500">
+<span class="text-2xl font-bold text-primary">04</span>
+</div>
+<h4 class="text-xl font-bold mb-3">Launch</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Strategic deployment, QA, and immediate growth monitoring.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: TRUST -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8 text-center">
+<p class="text-primary font-bold tracking-[0.2em] uppercase text-sm mb-12">Social Proof</p>
+<h2 class="text-4xl md:text-5xl font-bold tracking-tighter mb-20 max-w-4xl mx-auto text-balance">
+                "Lumora Triad didn't just build a site; they engineered a growth engine for our global operations."
+            </h2>
+<div class="flex flex-col items-center">
+<img class="w-16 h-16 rounded-full object-cover mb-4" data-alt="professional headshot of a creative director in his 30s with neutral studio lighting and grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZUw9KjSlZCGqBoa_QB_C4PfccKufzVL4qvFGrBpEUKi0SSBVfQSP_Fjcpmn8FfYubBaNnZXwRtMfY5JPgcAMcpYIMk3VbwwZt5XmB9IHMphtOGks9MX6RHJ2Nbxz9MHLSL0gnn6mXJ7j5n__LEeyVfuICoD4uG99z_DLBwIs-ocFYikyPb9ipOZ4BhEFti8HCmy44ED9OOXiO2KsFkf60tELZQb7o_5BZ6tZ0FwM0kgrWyuhyWmVczCFkYbmXnzIZkRVWxKS6D6Q"/>
+<p class="font-bold">Marcus Thorne</p>
+<p class="text-on-surface-variant text-sm">CEO at Vertex Dynamics</p>
+</div>
+<div class="mt-24 pt-24 border-t border-outline-variant/20 grid grid-cols-2 md:grid-cols-5 gap-12 items-center opacity-40 grayscale">
+<div class="text-2xl font-extrabold tracking-tighter">FORBES</div>
+<div class="text-2xl font-extrabold tracking-tighter">NIKE</div>
+<div class="text-2xl font-extrabold tracking-tighter">APPLE</div>
+<div class="text-2xl font-extrabold tracking-tighter">ADOBE</div>
+<div class="text-2xl font-extrabold tracking-tighter">STRIPE</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: FINAL CTA -->
+<section class="py-32 px-8">
+<div class="max-w-7xl mx-auto relative h-[614px] rounded-[4rem] overflow-hidden bg-zinc-950 flex flex-col items-center justify-center text-center px-6">
+<div class="absolute inset-0">
+<img class="w-full h-full object-cover opacity-30" data-alt="misty morning office interior with clean glass walls and silhouettes of trees outside in soft blue light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEBHgKyh5iHrJV6RX0cFir_sBEWMevv8ISgSZt8apaszhhs-v7EHFWmtTBLqzPwOdxGimvP6wMxeLt4hKBFIbYk5rQfmefRFrJbGfJ_4Ju04XMZFmLMcuYr4JBiODYJmMWcCynxOS9lGuyUBf3Z-9e66hyNX4-Vn07Fq9ZCvvQCooGwmgw-10wjr74LnWjF9FjA0-kSayATHkW9cuGBJcxxkLQ5NjapM5iwvHlAL6nciC8C9cbMN34_HGe7MAmO9-3ayP-0UsxCQo"/>
+</div>
+<div class="relative z-10">
+<h2 class="text-5xl md:text-7xl font-bold text-white tracking-tighter mb-10 text-balance">Ready to build something powerful?</h2>
+<button class="px-12 py-6 bg-primary text-white rounded-full font-bold text-xl hover:scale-105 transition-transform duration-300 shadow-2xl shadow-primary/40">
+                    Start Your Project
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] bg-zinc-50 dark:bg-zinc-900 mt-20">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 px-12 py-20 max-w-7xl mx-auto">
+<div class="col-span-2 md:col-span-1">
+<div class="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-8">Lumora Triad</div>
+<p class="text-zinc-500 dark:text-zinc-400 font-sans text-sm leading-relaxed max-w-xs">
+                    Pioneering the intersection of elite design and technical precision since 2018.
+                </p>
+</div>
+<div>
+<h4 class="text-zinc-900 dark:text-zinc-100 font-medium mb-6">Services</h4>
+<ul class="space-y-4">
+<li><a class="text-zinc-500 dark:text-zinc-400 font-sans text-sm hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-200" href="#">Digital Strategy</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 font-sans text-sm hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-200" href="#">UI/UX Design</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 font-sans text-sm hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-200" href="#">Development</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-zinc-900 dark:text-zinc-100 font-medium mb-6">Company</h4>
+<ul class="space-y-4">
+<li><a class="text-zinc-500 dark:text-zinc-400 font-sans text-sm hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-200" href="#">About Us</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 font-sans text-sm hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-200" href="#">Careers</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 font-sans text-sm hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-200" href="#">Press</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-zinc-900 dark:text-zinc-100 font-medium mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-zinc-500 dark:text-zinc-400 font-sans text-sm hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-200" href="#">Privacy Policy</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 font-sans text-sm hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-200" href="#">Terms of Service</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 font-sans text-sm hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-200" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 py-10 border-t border-zinc-200 dark:border-zinc-800 flex justify-between items-center">
+<p class="text-zinc-500 dark:text-zinc-400 text-xs">© 2024 Lumora Triad. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-zinc-400 hover:text-primary cursor-pointer transition-colors" data-icon="share">share</span>
+<span class="material-symbols-outlined text-zinc-400 hover:text-primary cursor-pointer transition-colors" data-icon="mail">mail</span>
+</div>
+</div>
+</footer>
+</body></html>

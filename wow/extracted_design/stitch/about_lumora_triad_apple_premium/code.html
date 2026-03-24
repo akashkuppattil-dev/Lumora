@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About — Lumora Triad</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary": "#ffffff",
+              "tertiary-fixed-dim": "#c6c6c8",
+              "error": "#ba1a1a",
+              "on-primary-container": "#fefcff",
+              "error-container": "#ffdad6",
+              "tertiary": "#5a5c5e",
+              "outline-variant": "#c1c6d7",
+              "outline": "#717786",
+              "on-primary-fixed": "#001a41",
+              "tertiary-container": "#737576",
+              "inverse-primary": "#adc6ff",
+              "surface-bright": "#fcf8fb",
+              "on-secondary-fixed": "#1b1b1d",
+              "surface": "#fcf8fb",
+              "tertiary-fixed": "#e2e2e4",
+              "on-tertiary-container": "#fcfcfe",
+              "on-error": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "surface-container-high": "#eae7ea",
+              "surface-dim": "#dcd9dc",
+              "on-secondary-fixed-variant": "#474649",
+              "secondary-fixed": "#e4e2e4",
+              "primary-container": "#0070eb",
+              "on-primary-fixed-variant": "#004493",
+              "surface-variant": "#e4e2e4",
+              "primary-fixed-dim": "#adc6ff",
+              "surface-container-lowest": "#ffffff",
+              "on-surface-variant": "#414755",
+              "inverse-on-surface": "#f3f0f2",
+              "secondary-container": "#e2dfe1",
+              "primary-fixed": "#d8e2ff",
+              "primary": "#0058bc",
+              "secondary": "#5f5e60",
+              "on-tertiary-fixed": "#1a1c1d",
+              "surface-container": "#f0edef",
+              "on-tertiary-fixed-variant": "#454749",
+              "on-surface": "#1b1b1d",
+              "surface-container-low": "#f6f3f5",
+              "surface-container-highest": "#e4e2e4",
+              "inverse-surface": "#303032",
+              "secondary-fixed-dim": "#c8c6c8",
+              "on-background": "#1b1b1d",
+              "surface-tint": "#005bc1",
+              "on-error-container": "#93000a",
+              "background": "#fcf8fb",
+              "on-secondary-container": "#636264"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+        .hero-gradient { background: radial-gradient(circle at 50% 50%, rgba(0, 88, 188, 0.03) 0%, rgba(252, 248, 251, 0) 70%); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(27,27,29,0.04)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-16">
+<div class="text-xl font-bold tracking-tighter text-zinc-900 dark:text-zinc-50">Lumora Triad</div>
+<div class="hidden md:flex items-center space-x-10 font-sans tracking-tight font-semibold text-sm">
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300" href="#">Home</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300" href="#">Services</a>
+<a class="text-blue-700 dark:text-blue-500 font-bold hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300" href="#">About</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-semibold text-sm scale-102 active:scale-98 transition-transform">Get Started</button>
+</div>
+</nav>
+<main class="pt-16">
+<!-- Hero Section: Manifesto Title -->
+<section class="relative min-h-[819px] flex flex-col items-center justify-center px-8 hero-gradient">
+<div class="max-w-4xl text-center">
+<span class="inline-block text-primary font-bold tracking-[0.2em] uppercase text-xs mb-8">Studio Manifesto</span>
+<h1 class="text-6xl md:text-8xl font-black tracking-tighter leading-[0.9] mb-12">
+                    Engineering <br/> <span class="text-outline-variant opacity-40 italic">Digital</span> Elegance.
+                </h1>
+<p class="text-xl md:text-2xl text-secondary leading-relaxed font-light max-w-2xl mx-auto">
+                    We don't build websites. We engineer digital galleries where human intuition meets technical precision. This is Lumora Triad.
+                </p>
+</div>
+</section>
+<!-- Our Story: Editorial Layout -->
+<section class="py-32 px-8 surface-container-low">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<div class="lg:col-span-5 space-y-12">
+<h2 class="text-4xl font-bold tracking-tight">Our Story</h2>
+<p class="text-2xl font-light leading-snug text-on-surface-variant">
+                        Lumora Triad began in a small laboratory, not with code, but with a question: Why has the internet lost its soul? 
+                    </p>
+<div class="aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-high shadow-2xl transform lg:-rotate-2">
+<img alt="Interior of a minimalist high-end design studio" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Interior of a minimalist high-end architectural studio with large windows, natural wood tables, and soft neutral daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAepv2X7-QqPSyBg9cEmbzTh_J5uYX-j7R_S_Niw6p4ENdLlL1LSuRwRtAdqDrD1gA4jAkGjmfKrkxp1LsmGr4u0G1u7iTgx8oDrcSdDikXajyaBPaPneUR7liBrfTyN8F8u_vGkdkqFixKPRIcG3o_msGJNUjcpO6Q4JRZhkuGup4DEs_VP0tOPYkCjMLimPjKbWeMNctRraiS34-MCiogQUKik8Pr6GS6DoPZzcC3-M3lhc7EDDKn-K8ga9VawI9Ds0IqXfNeNVc"/>
+</div>
+</div>
+<div class="lg:col-span-7 pt-20 lg:pt-48 lg:pl-12 space-y-8">
+<p class="text-lg leading-relaxed text-secondary">
+                        In the race for efficiency, the human experience became an afterthought. We saw interfaces that worked, but didn't feel. We saw engineering that functioned, but didn't inspire. 
+                    </p>
+<p class="text-lg leading-relaxed text-secondary">
+                        We founded this studio to restore the balance. By merging the rigors of engineering with the nuance of editorial design, we created a sanctuary for brands that refuse to be generic. We treat every pixel like a physical object, weighted with intention and finished with precision.
+                    </p>
+<blockquote class="text-3xl font-medium italic border-l-4 border-primary pl-8 mt-12">
+                        "Precision is the only luxury that matters in a digital world."
+                    </blockquote>
+</div>
+</div>
+</section>
+<!-- What We Believe: Clean Grid -->
+<section class="py-32 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="mb-20">
+<h2 class="text-sm font-bold tracking-[0.3em] uppercase text-primary mb-4">Core Principles</h2>
+<h3 class="text-5xl font-black tracking-tighter">The Human Laws.</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-1 px-1 bg-surface-container-high rounded-xl overflow-hidden shadow-sm">
+<div class="bg-surface p-12 space-y-6">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="air">air</span>
+</div>
+<h4 class="text-xl font-bold">Intentional Space</h4>
+<p class="text-secondary leading-relaxed">We believe whitespace is not empty; it is a structural element that gives content the oxygen to breathe and be understood.</p>
+</div>
+<div class="bg-surface p-12 space-y-6">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+</div>
+<h4 class="text-xl font-bold">Tactile Engineering</h4>
+<p class="text-secondary leading-relaxed">Interfaces should feel physically present. We use depth, friction, and weight to create digital objects that satisfy the senses.</p>
+</div>
+<div class="bg-surface p-12 space-y-6">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h4 class="text-xl font-bold">Unseen Complexity</h4>
+<p class="text-secondary leading-relaxed">The best technology is invisible. We build robust, scalable architectures so users can focus on the poetry of the experience.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Design + Engineering philosophy: Large Visual Contrast -->
+<section class="flex flex-col lg:flex-row min-h-screen">
+<!-- Dark Block: Engineering -->
+<div class="flex-1 bg-on-surface text-surface px-8 py-32 flex flex-col justify-center">
+<div class="max-w-xl mx-auto space-y-8">
+<span class="text-primary font-bold tracking-widest uppercase text-xs">The Rigor</span>
+<h2 class="text-6xl font-black tracking-tighter">The Science <br/>of Performance.</h2>
+<p class="text-xl text-tertiary-fixed leading-relaxed">
+                        Our engineering team operates with the precision of a watchmaker. We prioritize load speeds, accessibility, and semantic integrity above all else. Every line of code is an asset, not a liability.
+                    </p>
+<div class="pt-8 grid grid-cols-2 gap-8 border-t border-secondary/20">
+<div>
+<div class="text-4xl font-bold mb-2">99.9%</div>
+<div class="text-xs uppercase tracking-widest text-secondary">Uptime Standards</div>
+</div>
+<div>
+<div class="text-4xl font-bold mb-2">&lt;100ms</div>
+<div class="text-xs uppercase tracking-widest text-secondary">Response Latency</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Light Block: Design -->
+<div class="flex-1 bg-surface-container-lowest text-on-surface px-8 py-32 flex flex-col justify-center relative overflow-hidden">
+<div class="max-w-xl mx-auto space-y-8 relative z-10">
+<span class="text-primary font-bold tracking-widest uppercase text-xs">The Soul</span>
+<h2 class="text-6xl font-black tracking-tighter">The Art <br/>of Intuition.</h2>
+<p class="text-xl text-secondary leading-relaxed">
+                        Design at Lumora is an editorial exercise. We curate experiences that guide the eye and calm the mind. It’s about the perfect hierarchy, the subtle blur, and the weight of a font.
+                    </p>
+<div class="pt-8 grid grid-cols-2 gap-8 border-t border-outline-variant/30">
+<div>
+<div class="text-4xl font-bold mb-2">Zero</div>
+<div class="text-xs uppercase tracking-widest text-secondary-container">Standard Templates</div>
+</div>
+<div>
+<div class="text-4xl font-bold mb-2">Pixel</div>
+<div class="text-xs uppercase tracking-widest text-secondary-container">Perfect Execution</div>
+</div>
+</div>
+</div>
+<!-- Decorative background elements -->
+<div class="absolute -bottom-24 -right-24 w-96 h-96 bg-primary/5 rounded-full blur-[100px]"></div>
+</div>
+</section>
+<!-- Why Brands Choose Lumora -->
+<section class="py-40 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div>
+<h2 class="text-5xl font-black tracking-tighter mb-10">Why our partners <br/>stay forever.</h2>
+<div class="space-y-12">
+<div class="group">
+<h4 class="text-xl font-bold mb-4 flex items-center group-hover:text-primary transition-colors">
+                                    Strategic Stewardship 
+                                    <span class="material-symbols-outlined ml-2 opacity-0 group-hover:opacity-100 transition-all" data-icon="arrow_forward">arrow_forward</span>
+</h4>
+<p class="text-secondary leading-relaxed border-l-2 border-surface-container-high pl-6">We don't take orders; we build roadmaps. Our studio acts as a high-level consultant for brand growth and digital transformation.</p>
+</div>
+<div class="group">
+<h4 class="text-xl font-bold mb-4 flex items-center group-hover:text-primary transition-colors">
+                                    The "Un-Agency" Model
+                                    <span class="material-symbols-outlined ml-2 opacity-0 group-hover:opacity-100 transition-all" data-icon="arrow_forward">arrow_forward</span>
+</h4>
+<p class="text-secondary leading-relaxed border-l-2 border-surface-container-high pl-6">No account managers, no layers of bureaucracy. You work directly with the architects and artists who are building your future.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-1 lg:p-12 shadow-inner">
+<div class="grid grid-cols-1 gap-1">
+<div class="bg-surface-container-lowest p-8 rounded-lg mb-4">
+<p class="text-sm text-secondary uppercase tracking-widest mb-6">Average Engagement</p>
+<p class="text-6xl font-black tracking-tighter text-on-surface">3.5 Yrs</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-lg mb-4">
+<p class="text-sm text-secondary uppercase tracking-widest mb-6">Retention Rate</p>
+<p class="text-6xl font-black tracking-tighter text-primary">94%</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-lg">
+<p class="text-sm text-secondary uppercase tracking-widest mb-6">Design Awards</p>
+<p class="text-6xl font-black tracking-tighter text-on-surface">42+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 px-8 bg-surface-container-high">
+<div class="max-w-4xl mx-auto text-center space-y-12">
+<h2 class="text-5xl md:text-7xl font-black tracking-tighter">Ready to evolve?</h2>
+<p class="text-xl text-secondary max-w-xl mx-auto">We are currently accepting new partnerships for the upcoming quarter. Let’s build something permanent.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-full font-bold text-lg hover:shadow-xl hover:scale-105 active:scale-95 transition-all">Book a Consultation</button>
+<button class="text-on-surface font-bold text-lg hover:text-primary transition-colors flex items-center">
+                        View our Philosophy <span class="material-symbols-outlined ml-2" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-50 dark:bg-zinc-900 w-full rounded-t-[3rem]">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-12 max-w-7xl mx-auto px-12 py-20">
+<div class="col-span-2">
+<div class="text-lg font-black text-zinc-900 dark:text-zinc-50 mb-6">Lumora Triad</div>
+<p class="text-zinc-500 font-sans text-xs tracking-wide leading-relaxed max-w-xs">
+                    Engineering human-centric digital experiences for brands that value precision and performance.
+                </p>
+</div>
+<div class="flex flex-col space-y-4">
+<h5 class="text-xs font-bold text-zinc-900 dark:text-zinc-50 uppercase tracking-widest">Connect</h5>
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-sans text-xs" href="#">LinkedIn</a>
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-sans text-xs" href="#">Instagram</a>
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-sans text-xs" href="#">Twitter / X</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h5 class="text-xs font-bold text-zinc-900 dark:text-zinc-50 uppercase tracking-widest">Legal</h5>
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-sans text-xs" href="#">Privacy Policy</a>
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-sans text-xs" href="#">Terms of Service</a>
+<a class="text-zinc-500 hover:text-zinc-900 transition-colors font-sans text-xs" href="#">Cookie Settings</a>
+</div>
+<div class="col-span-2 flex flex-col justify-end items-end">
+<p class="text-zinc-400 font-sans text-[10px] uppercase tracking-[0.2em]">© 2024 Lumora Triad. Built for the Human Laboratory.</p>
+</div>
+</div>
+</footer>
+</body></html>

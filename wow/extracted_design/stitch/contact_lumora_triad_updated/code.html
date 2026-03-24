@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#1b1b1d",
+              "error-container": "#ffdad6",
+              "primary-fixed-dim": "#adc6ff",
+              "secondary": "#5f5e60",
+              "error": "#ba1a1a",
+              "surface-container": "#f0edef",
+              "on-secondary": "#ffffff",
+              "secondary-container": "#e2dfe1",
+              "on-secondary-fixed-variant": "#474649",
+              "surface-dim": "#dcd9dc",
+              "tertiary-container": "#737576",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#fcfcfe",
+              "secondary-fixed": "#e4e2e4",
+              "on-tertiary-fixed": "#1a1c1d",
+              "secondary-fixed-dim": "#c8c6c8",
+              "surface-bright": "#fcf8fb",
+              "surface-variant": "#e4e2e4",
+              "on-secondary-container": "#636264",
+              "background": "#fcf8fb",
+              "primary": "#0058bc",
+              "tertiary": "#5a5c5e",
+              "tertiary-fixed": "#e2e2e4",
+              "primary-container": "#0070eb",
+              "surface-tint": "#005bc1",
+              "outline-variant": "#c1c6d7",
+              "on-primary": "#ffffff",
+              "inverse-primary": "#adc6ff",
+              "on-background": "#1b1b1d",
+              "on-primary-container": "#fefcff",
+              "on-primary-fixed-variant": "#004493",
+              "on-error-container": "#93000a",
+              "inverse-surface": "#303032",
+              "tertiary-fixed-dim": "#c6c6c8",
+              "outline": "#717786",
+              "on-primary-fixed": "#001a41",
+              "surface-container-high": "#eae7ea",
+              "on-surface-variant": "#414755",
+              "surface-container-low": "#f6f3f5",
+              "on-surface": "#1b1b1d",
+              "primary-fixed": "#d8e2ff",
+              "surface-container-highest": "#e4e2e4",
+              "inverse-on-surface": "#f3f0f2",
+              "on-tertiary": "#ffffff",
+              "surface": "#fcf8fb",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed-variant": "#454749"
+            },
+            fontFamily: {
+              "headline": ["Inter", "sans-serif"],
+              "body": ["Inter", "sans-serif"],
+              "label": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #fcf8fb;
+            color: #1b1b1d;
+            font-family: 'Inter', sans-serif;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased">
+<!-- Top Navigation Bar - Updated per {{DATA:COMPONENTS:COMPONENTS_15}} -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(27,27,29,0.04)]">
+<div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between">
+<span class="text-xl font-bold tracking-tighter text-zinc-900 dark:text-zinc-50">Lumora Triad</span>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors duration-300 font-['Inter'] tracking-tight font-medium text-sm" href="#">Home</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors duration-300 font-['Inter'] tracking-tight font-medium text-sm" href="#">Services</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors duration-300 font-['Inter'] tracking-tight font-medium text-sm" href="#">About</a>
+<a class="text-blue-700 dark:text-blue-400 font-semibold font-['Inter'] tracking-tight text-sm hover:text-blue-600 dark:hover:text-blue-300 transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-sans font-semibold text-sm hover:opacity-80 transition-all duration-300 active:scale-95">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-8 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<!-- Left Side: Editorial Content -->
+<div class="space-y-12">
+<header class="space-y-6">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold tracking-widest uppercase">Contact Us</span>
+<h1 class="text-6xl md:text-7xl font-bold tracking-tighter leading-[0.9] text-on-surface">
+                        Let’s craft your <br/><span class="text-primary">digital legacy.</span>
+</h1>
+<p class="text-xl text-secondary font-body leading-relaxed max-w-lg">
+                        We blend human-centric engineering with editorial precision. Reach out to discuss how we can elevate your brand through purposeful design and robust technology.
+                    </p>
+</header>
+<div class="space-y-8">
+<!-- Contact Cards -->
+<div class="group flex items-start gap-6 p-6 rounded-xl hover:bg-surface-container-low transition-colors">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="text-sm font-bold text-secondary tracking-widest uppercase mb-1">Email Us</p>
+<a class="text-2xl font-semibold hover:text-primary transition-colors" href="mailto:hello@lumoratriad.in">hello@lumoratriad.in</a>
+</div>
+</div>
+<div class="group flex items-start gap-6 p-6 rounded-xl hover:bg-surface-container-low transition-colors">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<p class="text-sm font-bold text-secondary tracking-widest uppercase mb-1">Call Anytime</p>
+<a class="text-2xl font-semibold hover:text-primary transition-colors" href="tel:+911234567890">+91 98765 43210</a>
+</div>
+</div>
+<!-- WhatsApp Button -->
+<div class="pt-4">
+<a class="inline-flex items-center gap-3 bg-[#25D366] text-white px-8 py-4 rounded-full font-bold hover:shadow-lg hover:scale-105 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                            Chat on WhatsApp
+                        </a>
+</div>
+</div>
+<!-- Subtle Brand Image/Graphic -->
+<div class="relative w-full aspect-video rounded-xl overflow-hidden shadow-[0_20px_40px_rgba(27,27,29,0.04)]">
+<img alt="Lumora Triad Studio" class="w-full h-full object-cover" data-alt="Modern minimalist design studio interior with clean white desks, natural light, and high-end workstation setup in a professional environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM7VhWWJUyP_ShuIHdgqq0KzcuGNBCu62wUhLqaAl0HWkie5ujC-k3Ik82qZFkabvXuZp9_Or3J5NuN3gsQoo7ptkw2ZbgOuxAtub-bb6SE2lD1y810GhXfBVVhJT3OUFSn8ZauXnLhiOnzUnvZqEu05RWX7HwmJw4PiDYcYoQhIVVwZwayxEKXS8Z0rXXemre9gZQuLOve4xL7OXobj9Durw3v9KI802BrP67jMvVfOGutcNCnrS0tM-egFl8VLAZqUTD62DkSWA"/>
+</div>
+</div>
+<!-- Right Side: Inquiry Form -->
+<div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-[0_20px_40px_rgba(27,27,29,0.04)]">
+<form action="#" class="space-y-8">
+<div class="space-y-2">
+<h2 class="text-3xl font-bold tracking-tight">Project Inquiry</h2>
+<p class="text-secondary">Tell us about your vision and goals.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="relative group">
+<input class="peer w-full bg-surface-container-high border-none rounded-lg px-5 pt-7 pb-3 text-on-surface focus:ring-2 focus:ring-primary/40 transition-all placeholder-transparent" id="name" placeholder=" " type="text"/>
+<label class="absolute left-5 top-5 text-secondary text-sm transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-xs peer-focus:text-primary font-medium pointer-events-none" for="name">Your Full Name</label>
+</div>
+<div class="relative group">
+<input class="peer w-full bg-surface-container-high border-none rounded-lg px-5 pt-7 pb-3 text-on-surface focus:ring-2 focus:ring-primary/40 transition-all placeholder-transparent" id="email" placeholder=" " type="email"/>
+<label class="absolute left-5 top-5 text-secondary text-sm transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-xs peer-focus:text-primary font-medium pointer-events-none" for="email">Email Address</label>
+</div>
+</div>
+<div class="relative group">
+<input class="peer w-full bg-surface-container-high border-none rounded-lg px-5 pt-7 pb-3 text-on-surface focus:ring-2 focus:ring-primary/40 transition-all placeholder-transparent" id="subject" placeholder=" " type="text"/>
+<label class="absolute left-5 top-5 text-secondary text-sm transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-xs peer-focus:text-primary font-medium pointer-events-none" for="subject">Subject</label>
+</div>
+<div class="relative group">
+<select class="peer w-full bg-surface-container-high border-none rounded-lg px-5 pt-7 pb-3 text-on-surface focus:ring-2 focus:ring-primary/40 transition-all appearance-none" id="service">
+<option disabled="" selected="" value=""></option>
+<option value="ui-ux">UI/UX Design</option>
+<option value="development">Web Development</option>
+<option value="branding">Branding &amp; Identity</option>
+<option value="curation">Digital Curation</option>
+</select>
+<label class="absolute left-5 top-2 text-primary text-xs font-medium pointer-events-none" for="service">Service Needed</label>
+<div class="absolute right-5 top-1/2 -translate-y-1/2 pointer-events-none text-secondary">
+<span class="material-symbols-outlined" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</div>
+</div>
+<div class="relative group">
+<textarea class="peer w-full bg-surface-container-high border-none rounded-lg px-5 pt-7 pb-3 text-on-surface focus:ring-2 focus:ring-primary/40 transition-all placeholder-transparent resize-none" id="message" placeholder=" " rows="5"></textarea>
+<label class="absolute left-5 top-5 text-secondary text-sm transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-5 peer-focus:top-2 peer-focus:text-xs peer-focus:text-primary font-medium pointer-events-none" for="message">How can we help?</label>
+</div>
+<div class="flex items-center gap-3 px-1">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20" id="privacy" type="checkbox"/>
+<label class="text-sm text-secondary" for="privacy">I agree to the <a class="text-primary hover:underline" href="#">Privacy Policy</a> and data processing.</label>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-full font-bold text-lg hover:bg-primary-container hover:shadow-xl hover:scale-[1.01] active:scale-95 transition-all duration-300" type="submit">
+                        Send Inquiry
+                    </button>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer - Updated per {{DATA:COMPONENTS:COMPONENTS_15}} -->
+<footer class="w-full py-16 bg-zinc-50 dark:bg-zinc-900 border-t border-zinc-200">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+<div>
+<span class="text-lg font-bold tracking-tighter text-zinc-900 dark:text-zinc-50 mb-4 block">Lumora Triad</span>
+<p class="font-['Inter'] text-sm leading-relaxed text-zinc-500 dark:text-zinc-400 max-w-sm">Built for the Digital Curator. We engineer experiences that resonate at the intersection of tech and art.</p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<h4 class="font-bold mb-6 text-zinc-900 dark:text-zinc-50 text-sm uppercase tracking-widest">Explore</h4>
+<div class="flex flex-col space-y-4">
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-['Inter'] text-sm" href="#">Home</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-['Inter'] text-sm" href="#">Services</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-['Inter'] text-sm" href="#">About</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-['Inter'] text-sm" href="#">Contact</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-zinc-900 dark:text-zinc-50 text-sm uppercase tracking-widest">Legal</h4>
+<div class="flex flex-col space-y-4">
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-['Inter'] text-sm" href="#">Privacy</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-['Inter'] text-sm" href="#">Terms</a>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-zinc-200/50">
+<p class="font-['Inter'] text-sm leading-relaxed text-zinc-500">© 2024 Lumora Triad. Human-Centric Engineering.</p>
+</div>
+</footer>
+</body></html>
